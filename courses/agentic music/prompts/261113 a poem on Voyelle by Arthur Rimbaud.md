@@ -7,3 +7,13 @@
 6. to init make a central button named  “commencer”
 7. add a vexflow little staff on the right (transparent background, minimal width) with a random pitch and dynamics for each generation, transparency 50%, but big size. 
 ```
+
+##  prompt structure
+
+1. **Interface** (e.g., full-screen, dark mode)
+2. **Action/Interaction** (e.g., poem-based generation)
+3. **Visualization/Output** (e.g., words, colors, score)
+4. **Time Organization** (e.g., random intervals, pauses)
+5. **Sound Output** (e.g., Web Audio API, specific filters/pitches)
+6. **Termination/Decision** (e.g., end after 15 words with a double bar) 
+7. add  **music notation** capabilities 
