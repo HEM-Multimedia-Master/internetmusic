@@ -4,19 +4,19 @@
 
 ---
 
-2 : Ajouter des variations en fonction du nombre de traits de chaque mot : plus un caractère comporte de traits, plus la gamme sonore est large et plus l'amplitude des variations est importante, et inversement. 
-3: Utiliser simultanément un affichage en anglais en plein écran, avec les caractères disposés en une sphère semblable à une planète, accompagnée à chaque fois d'un clignotement de l'écran.
+4 : Ajouter des variations en fonction du nombre de traits de chaque mot : plus un caractère comporte de traits, plus la gamme sonore est large et plus l'amplitude des variations est importante, et inversement. 
+5: Utiliser simultanément un affichage en anglais en plein écran, avec les caractères disposés en une sphère semblable à une planète, accompagnée à chaque fois d'un clignotement de l'écran.
 
-4: Je souhaite obtenir un son numérique minimaliste, froid, sec et précis. J'utilise trois éléments sonores : des impulsions sinusoïdales courtes dans les basses fréquences, de légers bips sinusoïdaux dans les hautes fréquences, et des particules de bruit blanc filtrées par un filtre passe-bande.
-La plupart des sons ne durent que quelques dizaines de millisecondes, avec un attaque nette et pratiquement aucune résonance. Le rythme doit d’abord être régulier, comme un compteur mécanique, puis sauter occasionnellement un temps, ou laisser apparaître soudainement une petite série d’impulsions denses, suivie d’un silence complet. Les sauts entre les basses et les hautes fréquences doivent être clairement perceptibles, les hautes fréquences restant légères et fines. L’ensemble doit rester sec, sans aucune réverbération.
+6: Je souhaite obtenir un son numérique minimaliste, froid, sec et précis. J'utilise trois éléments sonores : des impulsions sinusoïdales courtes dans les basses fréquences, de légers bips sinusoïdaux dans les hautes fréquences, et des particules de bruit blanc filtrées par un filtre passe-bande.
+
+7: La plupart des sons ne durent que quelques dizaines de millisecondes, avec un attaque nette et pratiquement aucune résonance. Le rythme doit d’abord être régulier, comme un compteur mécanique, puis sauter occasionnellement un temps, ou laisser apparaître soudainement une petite série d’impulsions denses, suivie d’un silence complet. Les sauts entre les basses et les hautes fréquences doivent être clairement perceptibles, les hautes fréquences restant légères et fines. L’ensemble doit rester sec, sans aucune réverbération.
 Il ne s’agit pas d’un clignotement de l’image, mais d’un clignotement de chaque caractère pris individuellement lorsque la souris passe dessus.
 
 ---
 
 
-Voici la typologie synthétisée, courte et didactique :
+##  typologie synthétisée:
 
----
 1. **Compter les traits des lettres**
 2. **Régler le son selon le mot**
 3. **Jouer le coup de basse sec**
@@ -25,7 +25,17 @@ Voici la typologie synthétisée, courte et didactique :
 6. **Casser le rythme du métronome**
 7. **Dessiner la planète de lettres**
 8. **Allumer la lettre sous la souris**
-9. 
+
+
+9. **Count the strokes in the letters**  [ALGO]
+10. **Adjust the sound based on the word**  [MUSIC MAPPING]
+11. **Play a sharp bass note** [MUSIC COMPOSITION ]
+12. **Play the high-pitched beep** [MUSIC]
+13. **Create the crackling sound** [MUSIC]
+14. **Break the metronome’s rhythm** [TIME]
+15. **Draw the planet of letters** [VISUAL]
+16. **Light up the letter under the mouse**  [INTERFACE]
+
 ### 1. `analyzeStrokeCount(caractère)`
 * **Explication :** Compte le nombre de traits ou de segments d'un caractère pour mesurer sa densité visuelle.
 * **Exemple :** La lettre **« I »** = 1 trait (faible complexité) ; la lettre **« B »** ou un idéogramme = 4+ traits (forte complexité).
