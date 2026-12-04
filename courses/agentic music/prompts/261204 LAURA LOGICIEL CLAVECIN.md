@@ -1,3 +1,31 @@
+```mermaid
+flowchart TB
+    subgraph P1["1 · Architecture générale"]
+        A1["Fonction<br/>Coordonner interface, audio, vidéo, cues et DMX"]
+        A2["Technologies<br/>Svelte · TypeScript · Vite"]
+        A3["Apprentissages<br/>Modularité · Séparation des responsabilités<br/>Typage · Architecture événementielle"]
+        A1 --> A2 --> A3
+    end
+
+    subgraph P2["2 · Interface de concert"]
+        B1["Fonction<br/>Présenter des commandes sobres, lisibles et rapides"]
+        B2["Technologies<br/>Composants Svelte · HTML sémantique · CSS"]
+        B3["Apprentissages<br/>Composants réutilisables · Réactivité<br/>Ergonomie · Accessibilité"]
+        B1 --> B2 --> B3
+    end
+
+    subgraph P3["3 · Transport et tempo"]
+        C1["Fonction<br/>PLAY / STOP · Chronomètre · Métronome · BPM"]
+        C2["Technologies<br/>Web Audio API · Horloge audio<br/>Événements clavier"]
+        C3["Apprentissages<br/>Machine à états · Planification temporelle<br/>Différence entre temps audio et temps visuel"]
+        C1 --> C2 --> C3
+    end
+
+    P1 --> P2 --> P3
+```
+
+
+
 Conçois et développe une application audiovisuelle pour une performance de clavecin en direct. Elle doit réunir le traitement audio du microphone, la génération de visuels réactifs, le mapping vidéo et le contrôle de trois projecteurs DMX.
 
 L’application doit être réellement fonctionnelle et adaptée au concert : commandes rapides, fonctionnement local, interface discrète et paramètres mémorisables par cues.
