@@ -132,12 +132,12 @@ btn.addEventListener('click', () => {
 
 ## 5. L'Analogie avec Max/MSP
 
-| Concept Web Modulaire | Équivalent Max/MSP | Rôle |
-| :--- | :--- | :--- |
+| Concept Web Modulaire   | Équivalent Max/MSP                   | Rôle                                                 |
+| :---------------------- | :----------------------------------- | :--------------------------------------------------- |
 | **`synth.js` (export)** | `[p synth]` ou abstraction `.maxpat` | Boîte noire sonore réutilisable avec entrées/sorties |
-| **`style.css`** | Présentation / Inspector de Max | Esthétique, couleurs, typographie |
-| **`index.html`** | Objets UI (`live.dial`, `button`) | Disposition spatiale des contrôles |
-| **`main.js` (import)** | Cordons de patch (patch cables) | Logique de connexion et routage |
+| **`style.css`**         | Présentation / Inspector de Max      | Esthétique, couleurs, typographie                    |
+| **`index.html`**        | Objets UI (`live.dial`, `button`)    | Disposition spatiale des contrôles                   |
+| **`main.js` (import)**  | Cordons de patch (patch cables)      | Logique de connexion et routage                      |
 
 ---
 
