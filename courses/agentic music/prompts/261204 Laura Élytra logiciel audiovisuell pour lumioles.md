@@ -24,6 +24,37 @@ flowchart TB
     P1 --> P2 --> P3
 ```
 
+```mermaid
+
+flowchart TB
+    USER["Interprète"] --> UI["Interface Svelte"]
+    UI <-->|"Enregistrer / rappeler"| CUES["Cues et état du projet"]
+
+    MIC["Microphone du clavecin"] --> AUDIO["Moteur audio<br/>Effets · Sampler · Matrice"]
+    UI -->|"Paramètres"| AUDIO
+    AUDIO --> MASTER["Mixeur et sortie audio"]
+
+    MIC --> ANALYSIS["Analyse audio commune"]
+    ANALYSIS -->|"Amplitude et attaques"| VISUAL["Moteur visuel<br/>Noctiluques · Insectes · Hydra"]
+    ANALYSIS -->|"Déclenchements"| SYNTH["Synthétiseur d’insectes"]
+    SYNTH --> AUDIO
+
+    UI -->|"Paramètres"| VISUAL
+    VISUAL --> WARP["Mapping et morphing"]
+    WARP --> PREVIEW["Aperçu principal"]
+    WARP --> PROJECTOR["Fenêtre de projection"]
+
+    UI -->|"Commandes et animations"| DMX["Contrôleur DMX"]
+    DMX --> BRIDGE["Pont local WebSocket"]
+    BRIDGE --> USB["Interface uDMX"]
+    USB --> LIGHTS["Trois projecteurs"]
+
+    CUES -->|"Restaure les paramètres"| AUDIO
+    CUES -->|"Restaure les paramètres"| VISUAL
+    CUES -->|"Restaure les paramètres"| DMX
+```
+
+
 
 
 Conçois et développe une application audiovisuelle pour une performance de clavecin en direct. Elle doit réunir le traitement audio du microphone, la génération de visuels réactifs, le mapping vidéo et le contrôle de trois projecteurs DMX.

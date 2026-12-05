@@ -3,7 +3,7 @@ type: note
 title: Principes génératifs — Généalogie et systèmes / Generative Principles — Genealogy & Systems
 tags: [generativity, generative-art, agentic-music, cybernetics, complexity, web-audio]
 ---
-
+§
 # Principes Génératifs : Généalogie, État de l'Art et Systèmes Audio-Visuels
 # Generative Principles: Genealogy, State of the Art & Audiovisual Systems
 
@@ -11,10 +11,10 @@ tags: [generativity, generative-art, agentic-music, cybernetics, complexity, web
 
 ## Introduction (FR / EN)
 
-**🇫🇷 Français**
+
 L'**art génératif** et la **musique générative** désignent toute pratique artistique dans laquelle l'artiste conçoit un **système partiellement ou totalement autonome** — un ensemble de règles formelles, un algorithme informatique, un réseau cybernétique, un processus physico-chimique ou une architecture multi-agents — capable de produire des formes sensibles qui excèdent le geste d'écriture note à note. Selon la définition canonique de **Philip Galanter** (2003), la générativité ne dépend pas d'un style ni même du numérique, mais d'une **délégation contrôlée d'agence** (*controlled delegation of agency*) située sur le spectre de la complexité : entre la répétition cristalline (ordre total) et l'aléatoire pur (entropie maximale). Dans le cadre d'*Agentic Music*, comprendre ces principes fondamentaux permet de dépasser la « boîte noire » du prompt IA pour orchestrer lucidement règles déterministes, hasard borné, émergence locale et sélection humaine (*artist-in-the-loop*).
 
-**🇬🇧 English**
+
 **Generative art** and **generative music** refer to any artistic practice in which the creator designs a **partially or fully autonomous system**—a set of formal rules, a computer algorithm, a cybernetic feedback loop, a physical-chemical process, or a multi-agent architecture—capable of unfolding perceptual forms beyond note-by-note manual authorship. Following **Philip Galanter's** classic definition (2003), generativity is defined not by medium or visual style, but by a **controlled delegation of agency** across the complexity spectrum: poised between crystalline repetition (total order) and pure randomness (maximum entropy). Within *Agentic Music*, mastering these foundational mechanisms allows musicians to move past "black-box" AI prompting and deliberately compose the contract between deterministic rules, bounded chance, local emergence, and human curation (*artist-in-the-loop*).
 
 ---
