@@ -1,5 +1,5 @@
 2026-11-20
-# Class #02 — Modules & The Agent Ecosystem
+#  The Agent Ecosystem
 
 ## Key Outcomes
 
